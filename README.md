@@ -8,7 +8,7 @@ Award whatever you like: movies, TV, music, games, books, your family, your clas
 
 > 🎬 **Want to look around first?** Unzip it and double-click `open-site.bat` (on Mac or Linux: open a terminal in the folder, run `node scripts/serve.mjs 5501` and go to `http://localhost:5501`). Tap **Abrir demonstração** (open demo): the data is sample data and stays in your browser, so play around freely.
 
-> 🌎 The app speaks **English and Portuguese**: each device picks its language (it follows the browser by default, and can be changed in the menu). The installer and the code comments are in Portuguese for now; this guide walks you through every step.
+> 🌎 The app speaks **English and Portuguese**: each device picks its language (it follows the browser by default, and can be changed in the menu). The installers are in English; only the code comments are in Portuguese.
 
 ## 🎟️ For voters
 
