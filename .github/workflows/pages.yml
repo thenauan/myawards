@@ -16,6 +16,8 @@ concurrency:
 
 jobs:
   deploy:
+    # no repositório do MyAwards não há site: ele é só para baixar (cada um publica o seu)
+    if: github.repository != 'thenauan/myawards'
     runs-on: ubuntu-latest
     environment:
       name: github-pages

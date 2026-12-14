@@ -4,9 +4,9 @@
 
 Serve para o que você quiser premiar: cinema, séries, música, jogos, livros, a família, a turma da escola, o escritório… As categorias, as regras, o nome, a marca e o ícone são seus.
 
-🎬 **[Veja funcionando (demonstração)](https://thenauan.github.io/myawards/admin.html?demo)** · ⬇️ **[Baixar o MyAwards](https://github.com/thenauan/myawards/releases/latest/download/MyAwards.zip)**
+⬇️ **[Baixar o MyAwards](https://github.com/thenauan/myawards/releases/latest/download/MyAwards.zip)**
 
-> A demonstração usa dados de exemplo e fica só no seu navegador: mexa à vontade.
+> 🎬 **Quer ver antes de colocar no ar?** Descompacte o zip e dê dois cliques em `abrir-site.bat` (no Mac ou no Linux: no terminal, na pasta, `node scripts/serve.mjs 5501` e abra `http://localhost:5501`). Toque em **Abrir demonstração**: os dados são de exemplo e ficam só no seu navegador, então mexa à vontade.
 
 ## 🎟️ Para quem vota
 
@@ -111,7 +111,7 @@ Feito com HTML, CSS e JavaScript puro: sem build, sem dependências para o site 
 
 ## 🌎 In English
 
-**MyAwards** lets anyone run their own awards: guests nominate and vote from their phones, you tally the results in an admin panel, and at the party you present the winners in a live ceremony with envelopes, music, photos and videos. Free to host (GitHub Pages + Supabase), works offline for the admin, installable as an app, in Portuguese or English. Download **[MyAwards.zip](https://github.com/thenauan/myawards/releases/latest/download/MyAwards.zip)**, install [Node.js](https://nodejs.org) and [Git](https://git-scm.com/downloads), run `colocar-no-ar` (`.bat` on Windows, `.command` on Mac, `.sh` on Linux) and paste a Supabase access token and a GitHub token (scopes *repo* and *workflow*) when asked. Try the **[demo](https://thenauan.github.io/myawards/admin.html?demo)**.
+**MyAwards** lets anyone run their own awards: guests nominate and vote from their phones, you tally the results in an admin panel, and at the party you present the winners in a live ceremony with envelopes, music, photos and videos. Free to host (GitHub Pages + Supabase), works offline for the admin, installable as an app, in Portuguese or English. Download **[MyAwards.zip](https://github.com/thenauan/myawards/releases/latest/download/MyAwards.zip)**, install [Node.js](https://nodejs.org) and [Git](https://git-scm.com/downloads), run `colocar-no-ar` (`.bat` on Windows, `.command` on Mac, `.sh` on Linux) and paste a Supabase access token and a GitHub token (scopes *repo* and *workflow*) when asked. To try it first, run `abrir-site.bat` (or `node scripts/serve.mjs 5501`) and tap **Abrir demonstração** (open demo).
 
 ## 📜 Licença
 
