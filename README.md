@@ -13,6 +13,7 @@ Award whatever you like: movies, TV, music, games, books, your family, your clas
 ## 🎟️ For voters
 
 - 🗳️ **Nominations:** everyone nominates their favorites in each category, in order of preference.
+- 📋 **Shortlist (optional):** a phase between nominations and the final vote, where the people you invite pick their favorites from a longer list.
 - ⭐ **Voting:** once the finalists are set, everyone votes for who should win.
 - 🎲 **Betting pool:** guess who will take each award and compete for the podium of best guessers.
 - 🎬 **Ceremony:** at the party, the winners are revealed live, category by category.
@@ -23,6 +24,7 @@ Voters sign in with just their e-mail and a PIN, no account needed. Works on pho
 
 - 🧭 **Guided first setup:** the first time you open the panel, a step-by-step asks for the name, brand, award template (with ready-made categories) and dates. Everything can be changed later.
 - 🧮 **Automatic tally:** ranked-choice or most-mentioned for nominations; most votes or ranking for the final vote. Ties are yours to decide.
+- 👥 **Who votes:** add phases (like a shortlist), group voters into panels (a jury, for example) with a personal invite code each, and choose who votes in each phase and category: everyone, some panels or chosen people. The database enforces it, so nobody can vote where they are not allowed.
 - 🎨 **Your own identity:** name, brand, icon, theme colors, categories and the rules of each one.
 - 📺 **Live presentation:** ceremony screens with photos, videos, music and narration. The voice can be AI-generated, recorded with your microphone or uploaded.
 - 📣 **Promotion:** invitation, phase openings, nominees, winners and the betting-pool podium as ready-to-post story images, plus printable envelope cards.
