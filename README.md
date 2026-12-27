@@ -1,3 +1,5 @@
+> 🇧🇷 **Português:** [Leia este README em Português](README.pt-BR.md)
+
 # 🏆 MyAwards
 
 ✨ **Run your own awards, from scratch and for free.** Your friends nominate and vote from their phones, you tally everything in an admin panel and, on the big night, you reveal the winners in a real ceremony, with envelopes, music, photos and videos.
